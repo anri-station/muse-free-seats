@@ -43,7 +43,7 @@ Museのトークン節約のため、公開素材の一次処理を無料AI席�
 
 - 主力: さくらAI Engine / PLaMo / Qwen Model Studio / Kilo AI Gateway
 - 部品: Voyage（埋め込み）/ Jina（埋め込み・リランク・Reader）
-- 既存席: GLM（Z.ai）/ NVIDIA NIM / Cohere / Groq / Cloudflare Workers AI / Gemini無料枠 / OpenRouter無料モデル / Agnes
+- その他: GLM（Z.ai）/ NVIDIA NIM / Cohere / Groq / Cloudflare Workers AI / Gemini無料枠 / OpenRouter無料モデル / Agnes
 - 日本語追加: Sarashina（学習利用あり・日本限定）
 - 容量ルーレット型（通常タスクでは使わない）: Dahl / NovAI / Pollinations / AI Horde / OVH / BlockRun
 - 見送り: Fireworks / Scaleway / Inception / Regolo（30日トライアル一回限り）/ Vercel / Cerebras / SambaNova（生成不調）
