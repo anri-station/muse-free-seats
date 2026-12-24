@@ -26,6 +26,7 @@ Museのトークン節約のため、公開素材の一次処理（要約・分�
 - [EVALUATION.md](EVALUATION.md): ◎△×評価表と一般ユーザーへの導入順
 - [SKILL.md](SKILL.md): Muse用スキル本体
 - [SETUP.md](SETUP.md): 各席の登録手順と罠
+- [ROLES.md](ROLES.md): 役割ごとの使い分け（全席フラット検討）
 
 ## 「無料」の4類型（実測から）
 
