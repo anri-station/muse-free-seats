@@ -15,9 +15,9 @@
 | Agnes | 欧米 | Agnes-3.0-Flash | $0トライアル | テキスト予備席 | 動画はキュー満杯で使えず断念 |
 | NVIDIA NIM | 欧米 | 33モデル | 無料枠あり | モデル数の多さ | 遅い（81秒観測）、一部404 |
 | Groq | 欧米 | Llama系等 | 無料枠あり | 高速推論 | 公開素材のみ |
-| Cloudflare Workers AI | 欧米 | 各種 | 無料枠あり | 既存インフラと同居 | 公開素材のみ |
+| Cloudflare Workers AI | 欧米 | 各種 | 無料枠あり | Workers/Pages同居のエッジ推論・埋め込み | 公開素材のみ |
 | Gemini無料枠 | 欧米 | Gemini系 | 無料枠あり | 品質と速度 | 学習利用の可能性 |
-| OpenRouter無料 | 欧米 | :freeモデル群 | 1日50回 | モデル横断の窓口 | 枠が小さい（$10で1,000回/日に） |
+| OpenRouter無料 | 欧米 | :freeモデル群 | 1日50回 | 1キーでモデル横断比較・フォールバック | 枠が小さい（$10で1,000回/日に） |
 | Cohere | 欧米 | Command系 | トライアル | 埋め込み・リランクも | 非商用・評価用 |
 | Voyage | 欧米・部品 | Voyage-4、Rerank-3 | 2億トークン/モデル | 埋め込み量が桁違い | カードなし3RPM。カードで学習オプトアウト可 |
 | Jina | 欧米・部品 | Embeddings v5、Reranker v3.5、Reader | 1,000万トークン共有 | 100RPM＋Web Reader付き | 非商用（CC BY-NC） |
