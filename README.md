@@ -25,6 +25,7 @@ Museのトークン節約のため、公開素材の一次処理（要約・分�
 - [SEATS.md](SEATS.md): 無料席一覧と強み・弱み（実測）
 - [EVALUATION.md](EVALUATION.md): ◎△×評価表と一般ユーザーへの導入順
 - [SKILL.md](SKILL.md): Muse用スキル本体
+- [SETUP.md](SETUP.md): 各席の登録手順と罠
 
 ## 「無料」の4類型（実測から）
 
