@@ -36,3 +36,14 @@ Museのトークン節約のため、公開素材の一次処理を無料AI席�
 | リランク | Jina | Voyage |
 | 中国系意見 | Qwen経由GLM/Kimi | Dahl MiniMax |
 | 文字起こし | さくらWhisper（月50回） | Sarashina ASR |
+
+## 席インベントリ
+
+準備手順はSETUP.md、評価はEVALUATION.mdを参照。
+
+- 主力: さくらAI Engine / PLaMo / Qwen Model Studio / Kilo AI Gateway
+- 部品: Voyage（埋め込み）/ Jina（埋め込み・リランク・Reader）
+- 既存席: GLM（Z.ai）/ NVIDIA NIM / Cohere / Groq / Cloudflare Workers AI / Gemini無料枠 / OpenRouter無料モデル / Agnes
+- 日本語追加: Sarashina（学習利用あり・日本限定）
+- 容量ルーレット型（通常タスクでは使わない）: Dahl / NovAI / Pollinations / AI Horde / OVH / BlockRun
+- 見送り: Fireworks / Scaleway / Inception / Regolo（30日トライアル一回限り）/ Vercel / Cerebras / SambaNova（生成不調）
